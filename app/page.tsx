@@ -20,7 +20,7 @@ const buttonHover = {
 
 export default function Home() {
   return (
-    <main className="min-h-screen px-6 md:px-8 py-24 max-w-screen-md mx-auto">
+    <main className="min-h-screen px-6 md:px-8 pt-24 max-w-screen-md mx-auto">
       <DotPattern />
       <PageWrapper>
         {/* Hero Section */}
@@ -152,7 +152,7 @@ export default function Home() {
         </motion.section>
 
         {/* Footer */}
-        <motion.footer variants={fadeInUp} className="mt-24 border-t">
+        <motion.footer variants={fadeInUp} className="mt-24">
           <Footer />
         </motion.footer>
       </PageWrapper>

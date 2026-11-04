@@ -26,7 +26,7 @@ export default async function BlogPage() {
   const posts = await getAllPosts();
 
   return (
-    <main className="min-h-screen px-6 md:px-8 py-24 max-w-screen-md mx-auto">
+    <main className="min-h-screen px-6 md:px-8 pt-24 max-w-screen-md mx-auto">
       <DotPattern />
 
       <PageWrapper>
@@ -58,7 +58,7 @@ export default async function BlogPage() {
         </AnimatedSection>
 
         {/* Footer */}
-        <AnimatedSection className="mt-24 border-t">
+        <AnimatedSection className="mt-24">
           <Footer />
         </AnimatedSection>
       </PageWrapper>
