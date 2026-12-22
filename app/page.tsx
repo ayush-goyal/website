@@ -39,7 +39,7 @@ export default function Home() {
             transition={{ delay: 0.2 }}
             className="text-base text-muted-foreground max-w-2xl"
           >
-            product engineer. currently based in nyc working @ clay.
+            product engineer. currently based in nyc.
           </motion.p>
         </motion.section>
 
@@ -54,7 +54,7 @@ export default function Home() {
                 title: "software engineer",
                 company: "clay",
                 companyUrl: "https://clay.com",
-                period: "march 2025 - present",
+                period: "march 2025 - december 2026",
               },
               {
                 title: "software engineer",
